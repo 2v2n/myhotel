@@ -1,0 +1,286 @@
+// 기본 색상 설정
+$primary-color: #dfa974;
+$heading-color: #111;
+$text-color: #6b6b6b;
+$dark-text-color: #19191a;
+$light-text-color: #707079;
+$border-color: #e5e5e5;
+$bg-light: #f9f9f9;
+$footer-text-color: #aaaab3;
+
+// 폰트 설정
+$font-body: "Noto Sans", sans-serif;
+$font-heading: "Noto Sans", sans-serif;
+$logo-font: "Monoton", sans-serif;
+
+// 기본 스타일 설정
+html, body {
+    height: 100vh;
+    font-family: $font-body;
+    font-smooth: antialiased;
+    --webkit-font-smooth: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    margin: 0;
+    color: $heading-color;
+    font-weight: 500;
+    font-family: $font-heading;
+}
+
+h1 {font-size: 3.5rem;}
+h2 {font-size: 3rem;}
+h3 {font-size: 2.5rem;}
+h4 {font-size: 2rem;}
+h5 {font-size: 1.5rem;}
+h6 {font-size: 1rem;}
+
+p {
+    font-size: 1rem;
+    font-family: $font-body;
+    color: $text-color;
+    line-height: 1.5rem;
+    margin: 0 0 1rem 0;
+}
+
+a {
+    &:hover, &:focus {
+        text-decoration: none;
+        outline: none;
+        color: #fff;
+    }
+}
+
+ul, ol {
+    padding: 0;
+    margin: 0;
+}
+
+// Header 디자인
+.header-section {
+    &.header-noraml .menu-item {
+        box-shadow: 0px 12px 15px rgba(26, 11, 12, .25);
+    }
+}
+.top-nav {
+    border-bottom: 1px solid $border-color;
+
+    .tn-left {
+        li {
+            list-style: none;
+            display: inline-block;
+            font-size: 1rem;
+            color: $dark-text-color;
+            font-weight: 500;
+            padding: 1rem 0;
+            margin-right: 4rem;
+            position: relative;
+
+            &::after {
+                content: '';
+                position: absolute;
+                right: -2rem;
+                top: 0;
+                width: 1px;
+                height: 100%;
+                background: $border-color;
+            }
+
+            &:last-child {
+                margin-right: 0;
+                &::after {
+                    content: '';
+                    display: none;
+                }
+            }
+            
+            .icon {
+                color: $primary-color;
+                margin-right: .2rem;
+            }
+        }
+    }
+
+    .tn-right {
+        text-align: right;
+        display: flex;
+        justify-content: flex-end;
+        align-items: center;
+        .top-social {
+            display: inline-block;
+            margin-right: 2rem;
+            padding: .5rem 0;
+
+            a {
+                display: inline-block;
+                font-size: 1.5rem;
+                color: $dark-text-color;
+                margin-left: .3rem;
+            }
+        }
+    }
+
+    .bk-btn {
+        display: inline-block;
+        font-size: 1rem;
+        font-weight: 700;
+        padding: 1rem 2rem;
+        background: $primary-color;
+        color: $bg-light;
+        text-transform: uppercase;
+        letter-spacing: .1rem;
+    }
+
+// 드롭다운 디자인
+    #language-selector {
+        box-sizing: border-box;
+        display: inline-block;
+        text-align: center;
+        font-size: 1rem;
+        min-width: 8rem;
+        padding: .5rem .5rem;
+        margin: calc(.5rem - 1px) 1rem;
+        border-radius: 3px;
+        border: 1px solid $border-color;
+
+        span {
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+
+            img {
+                margin-right: .3rem; 
+            }
+        }
+
+        &::after {
+            content: '';
+            display: none;
+        }
+
+        &:hover, &.btn.show {
+            background: #fff !important;
+            color: $dark-text-color;
+        }
+    }
+
+    .dropdown-menu {
+        box-sizing: border-box;
+        text-align: center;
+        font-size: 1rem;
+        padding: 0;
+        margin: 0;
+        border-radius: 3px;
+        border: 1px solid $border-color;
+
+        a.dropdown-item {
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: .2rem 0;
+
+            img {
+                margin-right: .3rem;
+            }
+
+            span {
+                width: 5rem;
+            }
+
+            &:active, &:hover {
+                background-color: $border-color;
+                color: $dark-text-color;
+            }
+        }
+    }
+}
+
+// 메인 디자인
+.menu-item {
+    position: relative;
+    z-index: 999;
+    //로고 디자인
+    .logo {
+        display: inline-block;
+        padding: 1.5rem 0;
+        text-decoration: none;
+        a {
+            font-size: 3rem !important;
+            color: $dark-text-color;
+            font-family: $logo-font;
+            text-decoration: none !important;
+            
+            &:hover {
+                color: $primary-color;
+            }
+        }
+    }
+
+    // 내비게이션 디자인
+    .nav-menu {
+        text-align: right;
+        .main-menu {
+            display: inline-block;
+            li {
+                list-style: none;
+                display: inline-block;
+                position: relative;
+                z-index: 1;
+
+                &.active a::after {
+                    opacity: 1;
+                }
+
+                &:hover .dropdown {
+                    top: 6rem;
+                    opacity: 1;
+                    visibility: visible;
+                }
+
+                a {
+                    font-size: 1rem;
+                    color: $dark-text-color;
+                    font-weight: 600;
+                    display: inline-block;
+                    padding: 1.5rem 2rem 1.5rem 0;
+                    position: relative;
+                    transition: all 300ms;
+                    text-decoration: none;
+
+                    &::after {
+                        content: '';
+                        position: absolute;
+                        left: 0;
+                        top: 3.2rem;
+                        width: 100%;
+                        height: .15rem;
+                        background: $primary-color;
+                        opacity: 0;
+                        transition: 300ms;
+                    }
+                }
+
+                &:last-child a{
+                        padding-right: 0;
+                }
+            }
+        }
+        .input-group {
+            float: right;
+            #search {
+                height: 2rem;
+                margin-bottom: 1rem;
+            }
+            #input-group-text {
+                margin-bottom: 1rem;
+            }
+        }
+    }
+}
+
+section.hero {
+    padding-left: 0;
+    padding-right: 0;
+}

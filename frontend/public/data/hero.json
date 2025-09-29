@@ -1,0 +1,50 @@
+[
+    {
+        "id": 1,
+        "url": "/upload/hero/h-001.jpg",
+        "alt": "slide1",
+        "title": "Pages & PlayList",
+        "contents": "책장과 플레이리스트가 함께하는 휴식",
+        "href": "#rooms/1"
+    },
+    {
+        "id": 2,
+        "url": "/upload/hero/h-002.jpg",
+        "alt": "slide2",
+        "title": "Pages & PlayList",
+        "contents": "책장과 플레이리스트가 함께하는 휴식",
+        "href": "#rooms/2"
+    },
+    {
+        "id": 3,
+        "url": "/upload/hero/h-003.jpg",
+        "alt": "slide3",
+        "title": "Pages & PlayList",
+        "contents": "책장과 플레이리스트가 함께하는 휴식",
+        "href": "#rooms/3"
+    },
+        {
+        "id": 4,
+        "url": "/upload/hero/h-004.jpg",
+        "alt": "slide4",
+        "title": "Pages & PlayList",
+        "contents": "책장과 플레이리스트가 함께하는 휴식",
+        "href": "#rooms/4"
+    },
+    {
+        "id": 5,
+        "url": "/upload/hero/h-005.jpg",
+        "alt": "slide5",
+        "title": "Pages & PlayList",
+        "contents": "책장과 플레이리스트가 함께하는 휴식",
+        "href": "#rooms/5"
+    },
+    {
+        "id": 6,
+        "url": "/upload/hero/h-006.jpg",
+        "alt": "slide6",
+        "title": "Pages & PlayList",
+        "contents": "책장과 플레이리스트가 함께하는 휴식",
+        "href": "#rooms/6"
+    }
+]
