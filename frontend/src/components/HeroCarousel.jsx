@@ -1,46 +1,44 @@
-import React, { useState, useEffect, useRef} from 'react'
-import { Carousel, Col } from 'react-bootstrap'
+import React from 'react'
+import { Carousel, Button } from 'react-bootstrap'
+import { Link } from 'react-router-dom'
 
-const HeroCarousel = ({data = '/data/hero.json', height = '70vh', interval = 4000, controls = true, indicators = true, pause = 'hover', fade = true, className = ''}) => {
-    const [slides, setSlides] = useState([]);
-    const [loading, setLoading] = useState(true);
-    const [error, setError] = useState(null);
+const HeroCarousel = ({item, height}) => {
 
-    const nextImg = useRef(null);
-
-    useEffect(() => {
-        const ctrl = new AbortController();
-        (async () => {
-            try {
-            setLoading(true);
-            const res = await fetch(data, {signal: ctrl.signal, cache: 'no-store'});
-            if(!res.ok) throw new Error(`HTTP ${res.status}`);
-            const dt = await res.json();
-            if(!Array.isArray(dt)) throw new Error('JSON 파일이 배열이 아닙니다');
-            setSlides(dt);
-            } catch(e) {
-                if(e.name !== 'AbortError') setError(e.message || String(e))
-            } finally {
-                setLoading(false)
-            }
-        })();
-        return () => ctrl.abort()
-    }, [data])
-    return (
-    <section className={`position-relative ${className}`} style={{height, paddingLeft: 0, paddingRight: 0}}>
-        <Carousel fade={fade} controls={controls} indicators={indicators} interval={interval} pause={pause} touch className='h-100'>
-            {
-                slides.map((s, idx) => 
-                    <Carousel.Item key={s.id ?? idx} className='h-100'>
-                        <div className="position-relative h-100">
-                            <img src={s.url} alt={s.alt} className='d-block w-100 object-fit-cover' style={{height}} />
-                        </div>
-                    </Carousel.Item>
-                )
-            }
-        </Carousel>
-    </section>
-  )
-}
+  return (
+          <div className="position-relative h-100">
+           <img src={item.url}
+                alt={item.alt}
+                className="d-block w-100 h-100 object-fit-cover"
+            />    
+            {(item.title || item.contents)&&(
+              <Carousel.Caption className="text-start"
+                 style={{ top: '65%', transform: 'translateY(-50%) '}}>
+                 {item.title && <h1 className="fw-bold" 
+                                    style={{
+                                       color:'#fff', 
+                                       textShadow: '0 0 10px rgba(0,0,0,0.2)',
+                                       letterSpacing:'-2px'}}>{item.title}</h1>}
+                 {item.contents && <p style={{ 
+                                         fontSize:'25px', 
+                                         color:'#fff', 
+                                         marginTop:'15px',
+                                         marginBottom:'20px',
+                                         fontWeight: 500,
+                                         textShadow: '0 0 10px rgba(0,0,0,0.2)' }}>{item.contents}</p>}
+                  {item.href && (
+                     <Button variant="outline-light" 
+                             as={Link} 
+                             to={`/${String(item.href).replace(/^\/+/,'')}`} 
+                             size='lg'
+                             className="shadow"
+                             style={{ paddingLeft:'40px', paddingRight: '40px'}}>
+                        View Detail
+                     </Button>
+                  )}                        
+              </Carousel.Caption>
+            )}
+        </div>     
+  );
+};
 
 export default HeroCarousel

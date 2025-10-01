@@ -1,16 +1,16 @@
 import React from 'react'
-import { Link } from 'react-router'
+import { Link } from 'react-router-dom'
 
 const Navigation = () => {
   return (
-    <nav className='main-menu'>
-        <li><Link to="/rooms">Rooms</Link></li>
-        <li><Link to="/room-detail">room-detail</Link></li>
-        <li><Link to="/">Rooms</Link></li>
-        <li><Link to="/rooms">Rooms</Link></li>
-        <li><Link to="/rooms">Rooms</Link></li>
-        <li><Link to="/rooms">Rooms</Link></li>
-    </nav>
+    <nav className="mainmenu mobile-menu">
+       <ul>
+           <li><Link to="/rooms">Rooms</Link></li>
+           <li><Link to="/rooms">About</Link></li>
+           <li><Link to="/rooms">Service</Link></li>
+           <li><Link to="/rooms">Contact</Link></li>
+       </ul>
+    </nav>    
   )
 }
 

@@ -1,50 +1,44 @@
 [
-    {
-        "id": 1,
-        "url": "/upload/hero/h-001.jpg",
-        "alt": "slide1",
-        "title": "Pages & PlayList",
-        "contents": "책장과 플레이리스트가 함께하는 휴식",
-        "href": "#rooms/1"
+    { "id" : 1, 
+      "url": "/upload/hero/h-001.jpg", 
+      "alt": "slide01", 
+      "title": "Pages & PlayList", 
+      "contents":"책장과 플레이리스트가 함께 하는 휴식",
+      "href":"rooms/1"
     },
-    {
-        "id": 2,
-        "url": "/upload/hero/h-002.jpg",
-        "alt": "slide2",
-        "title": "Pages & PlayList",
-        "contents": "책장과 플레이리스트가 함께하는 휴식",
-        "href": "#rooms/2"
+    { "id" : 2, 
+      "url": "/upload/hero/h-002.jpg", 
+      "alt": "slide02", 
+      "title": "DAY GLAMPING", 
+      "contents":"카바나 스타일의 넓고 아늑한 글램핑 빌리지에서의 피크닉",
+      "href":"rooms/2"
     },
-    {
-        "id": 3,
-        "url": "/upload/hero/h-003.jpg",
-        "alt": "slide3",
-        "title": "Pages & PlayList",
-        "contents": "책장과 플레이리스트가 함께하는 휴식",
-        "href": "#rooms/3"
+    { "id" : 3, 
+      "url": "/upload/hero/h-003.jpg", 
+      "alt": "slide03", 
+      "title": "Rewards Jeju Discovery", 
+      "contents":"맛있는 현지 음식부터 광광지 무료 셔틀버스와 함께",
+      "href":"rooms/3"
     },
-        {
-        "id": 4,
-        "url": "/upload/hero/h-004.jpg",
-        "alt": "slide4",
-        "title": "Pages & PlayList",
-        "contents": "책장과 플레이리스트가 함께하는 휴식",
-        "href": "#rooms/4"
+    { "id" : 4, 
+      "url": "/upload/hero/h-004.jpg", 
+      "alt": "slide04", 
+      "title": "Rewards Monsoon Hocance", 
+      "contents":"쏟아지는 빗소리마저 휴식이 되는 시간, 호캉스를 즐기세요.",
+      "href":"rooms/1"
     },
-    {
-        "id": 5,
-        "url": "/upload/hero/h-005.jpg",
-        "alt": "slide5",
-        "title": "Pages & PlayList",
-        "contents": "책장과 플레이리스트가 함께하는 휴식",
-        "href": "#rooms/5"
+    { "id" : 5, 
+      "url": "/upload/hero/h-005.jpg", 
+      "alt": "slide05", 
+      "title": "Pages & PlayList", 
+      "contents":"책장과 플레이리스트가 함께 하는 휴식",
+      "href":"rooms/2"
     },
-    {
-        "id": 6,
-        "url": "/upload/hero/h-006.jpg",
-        "alt": "slide6",
-        "title": "Pages & PlayList",
-        "contents": "책장과 플레이리스트가 함께하는 휴식",
-        "href": "#rooms/6"
-    }
+    { "id" : 6, 
+      "url": "/upload/hero/h-006.jpg", 
+      "alt": "slide06", 
+      "title": "Rewards Jeju Discovery", 
+      "contents":"맛있는 현지 음식부터 광광지 무료 셔틀버스와 함께",
+      "href":"rooms/3"
+    }            
 ]
